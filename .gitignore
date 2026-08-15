@@ -1,0 +1,17 @@
+.gradle/
+.idea/
+local.properties
+*.iml
+build/
+**/build/
+captures/
+*.jks
+*.keystore
+*.apk
+*.aab
+*.env
+.env*
+keystore.properties
+google-services.json
+build-reports/
+build-reports.zip

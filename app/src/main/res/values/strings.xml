@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Vozumi</string>
+    <string name="ime_name">Vozumi</string>
+    <string name="ime_subtype_voice">Vozumi Voice Keyboard</string>
+    <string name="ime_status_ready">Ready</string>
+    <string name="ime_status_recording">REC  %1$s</string>
+    <string name="ime_status_transcript_ready">Transcript ready</string>
+    <string name="ime_action_mic">MIC</string>
+    <string name="ime_action_stop">STOP</string>
+    <string name="ime_action_insert">INSERT</string>
+    <string name="ime_action_cancel">Cancel</string>
+</resources>
